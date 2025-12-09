@@ -1,0 +1,43 @@
+body {
+    background-color: blanchedalmond;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.common {
+    background-color: aliceblue;
+    border: 2px solid white;
+    position: absolute;
+
+}
+
+.header {
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    height: 100px; 
+}
+.left{
+    top: 115px;
+    left: 5px;
+    bottom: 40px;
+    width: 100px;
+}
+.main {
+    top: 115px;
+    left: 115px;
+    right: 115px;
+    bottom: 40px;
+}
+.right {
+    top: 115px;
+    right: 5px;
+    bottom: 40px;
+    width: 100px;
+}
+.footer {
+    bottom: 5px;
+    height: 25px;
+    left: 5px;
+    right: 5px;
+    position:fixed;
+}
